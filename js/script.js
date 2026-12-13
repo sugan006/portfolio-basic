@@ -48,15 +48,15 @@ ScrollReveal({
 
 ScrollReveal().reveal(".home-content, .heading", { origin: "top" });
 ScrollReveal().reveal(
-  ".home-img, .services-container, .timeline, .featured-project, .portfolio-box, .contact form",
+  ".home-img, .services-container, .timeline, .case-study, .contact form",
   { origin: "bottom" }
 );
-ScrollReveal().reveal(".home-content h1, .about-img", { origin: "left" });
+ScrollReveal().reveal(".home-content h1, .about-facts", { origin: "left" });
 ScrollReveal().reveal(".home-content p, .about-content", { origin: "right" });
 
 /*==================== typed js ====================*/
 const typed = new Typed(".multiple-text", {
-  strings: ["Full-Stack Software Engineer", ".NET Developer", "React / Next.js Developer"],
+  strings: [".NET Engineer", "Full-Stack Developer", "AI Integration Builder"],
   typeSpeed: 100,
   backSpeed: 100,
   backDelay: 1000,

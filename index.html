@@ -3,11 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Suganjan Senthilkumaran | Full-Stack Software Engineer</title>
+    <title>Suganjan Senthilkumaran | .NET &amp; Full-Stack Software Engineer</title>
     <meta
       name="description"
-      content="Suganjan Senthilkumaran – Full-Stack Software Engineer from Jaffna, Sri Lanka. C# / .NET, React, Next.js, Angular, SQL, Docker and AWS."
+      content="Suganjan Senthilkumaran – .NET and full-stack software engineer in Jaffna, Sri Lanka. Reliable web apps with C# / .NET, React, Next.js and Angular, and AI features that don't make things up."
     />
+    <link rel="canonical" href="https://portfolio-sugan.netlify.app/" />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#1f242d" />
+
+    <!-- link previews (LinkedIn, WhatsApp, X) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://portfolio-sugan.netlify.app/" />
+    <meta property="og:title" content="Suganjan Senthilkumaran – .NET Engineer" />
+    <meta property="og:description" content="Reliable web apps, and AI features that don't make things up. Try FinTrack, a live finance app with an AI assistant." />
+    <meta property="og:image" content="https://portfolio-sugan.netlify.app/images/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
 
     <!-- box icons -->
     <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
@@ -39,10 +52,10 @@
         <h3>Hello, I'm</h3>
         <h1>Suganjan Senthilkumaran</h1>
         <h3>And I'm a <span class="multiple-text"></span></h3>
+        <p class="hero-line">.NET engineer who builds reliable web apps, and AI features that don't make things up.</p>
         <p>
-          Software Engineer with 2.5 years of experience building and supporting production web applications
-          with C# / .NET, React, Next.js and Angular, backed by SQL databases, Docker and AWS. Based in Jaffna,
-          Sri Lanka.
+          2.5 years building and supporting production software with C# / .NET, React, Next.js and Angular,
+          backed by SQL databases. Based in Jaffna, Sri Lanka.
         </p>
         <div class="social-media">
           <a href="https://www.linkedin.com/in/suganjan-senthilkumaran-9163b31ab" target="_blank" rel="noopener" aria-label="LinkedIn"
@@ -53,18 +66,39 @@
           ></a>
           <a href="mailto:senthilkumaran.suganjan@gmail.com" aria-label="Email"><i class="bx bx-envelope"></i></a>
         </div>
-        <a href="cv/Suganjan_Senthilkumaran_CV.pdf" class="btn" target="_blank" rel="noopener">Download CV</a>
+        <div class="hero-buttons">
+          <a href="https://fintrack-suganjan.netlify.app" class="btn" target="_blank" rel="noopener">Try FinTrack</a>
+          <a href="cv/Suganjan_Senthilkumaran_CV.pdf" class="btn btn-outline" target="_blank" rel="noopener">Download CV</a>
+        </div>
+        <p class="availability">
+          <span class="dot" aria-hidden="true"></span>Open to full-time .NET roles and freelance AI projects
+        </p>
       </div>
 
       <div class="home-img">
-        <img src="images/home.png" alt="Suganjan Senthilkumaran" />
+        <img src="images/home.png" alt="Suganjan Senthilkumaran" width="384" height="649" />
       </div>
     </section>
 
     <!-- about -->
     <section class="about" id="about">
-      <div class="about-img">
-        <img src="images/about.png" alt="Suganjan Senthilkumaran" />
+      <div class="about-facts">
+        <div class="fact">
+          <strong>2.5</strong>
+          <span>years building production software</span>
+        </div>
+        <div class="fact">
+          <strong>4</strong>
+          <span>teams: flight catering, finance ERP, an AI utility project, event ticketing</span>
+        </div>
+        <div class="fact">
+          <strong>83</strong>
+          <span>automated tests in FinTrack</span>
+        </div>
+        <div class="fact">
+          <strong>1</strong>
+          <span>live AI app anyone can try, no sign-up</span>
+        </div>
       </div>
 
       <div class="about-content">
@@ -77,9 +111,10 @@
           services for an AI project with Lanka Electricity Company.
         </p>
         <p>
-          I enjoy taking ownership from requirement to production, especially debugging and improving live systems.
-          I use AI coding tools like Claude Code and GitHub Copilot daily, while reviewing and testing everything
-          myself.
+          Lately I've been adding AI to real applications the careful way: the model interprets what the user
+          means, and the application calculates the answer from real data, so it can't invent numbers. I enjoy
+          taking ownership from requirement to production, and I use AI coding tools like Claude Code and GitHub
+          Copilot daily while reviewing and testing everything myself.
         </p>
         <a href="#projects" class="btn">See my work</a>
       </div>
@@ -99,7 +134,7 @@
         <div class="services-box">
           <i class="bx bx-code-alt"></i>
           <h3>Frontend</h3>
-          <p>React, Next.js, Angular, TypeScript, JavaScript, Tailwind CSS, HTML, CSS</p>
+          <p>React, Next.js, Angular, TypeScript, JavaScript, Tailwind CSS, Progressive Web Apps, HTML, CSS</p>
         </div>
 
         <div class="services-box">
@@ -109,9 +144,15 @@
         </div>
 
         <div class="services-box">
+          <i class="bx bx-bot"></i>
+          <h3>AI Integration</h3>
+          <p>LLM APIs (Google Gemini, Groq), structured JSON outputs with validation, prompt design, usage limits and cost control</p>
+        </div>
+
+        <div class="services-box">
           <i class="bx bx-cloud"></i>
           <h3>Cloud &amp; DevOps</h3>
-          <p>AWS (Elastic Beanstalk, EC2, RDS, IAM, CloudWatch), Docker, GitHub Actions CI, Azure DevOps, Git</p>
+          <p>AWS (Elastic Beanstalk, EC2, RDS, IAM, CloudWatch), Docker, GitHub Actions CI, Azure DevOps, Render, Neon, Netlify, Git</p>
         </div>
       </div>
     </section>
@@ -163,88 +204,106 @@
     <section class="portfolio" id="projects">
       <h2 class="heading">Featured <span>Project</span></h2>
 
-      <div class="featured-project">
-        <img src="images/fintrack.jpg" alt="FinTrack dashboard with monthly summary and spending chart" />
-        <div class="featured-content">
-          <h3>FinTrack – Personal Finance Tracker</h3>
-          <p>
-            A full-stack finance app with accounts, transactions with filters and paging, transfers between accounts
-            and a monthly dashboard with a spending chart.
-          </p>
-          <ul class="tags">
-            <li>ASP.NET Core (.NET 9)</li>
-            <li>EF Core</li>
-            <li>SQL Server</li>
-            <li>JWT auth</li>
-            <li>xUnit</li>
-            <li>Next.js</li>
-            <li>TypeScript</li>
-            <li>Tailwind</li>
-            <li>Docker</li>
-            <li>AWS</li>
-            <li>GitHub Actions</li>
-          </ul>
+      <article class="case-study">
+        <div class="case-intro">
+          <div>
+            <h3>FinTrack – Personal Finance Tracker with an AI Assistant</h3>
+            <p>
+              Track accounts, income, expenses and transfers, see a monthly dashboard, and ask questions about your
+              money in plain English. It installs on a phone like an app.
+            </p>
+          </div>
           <div class="project-links">
-            <a href="https://fintrack-suganjan.netlify.app" class="btn" target="_blank" rel="noopener">Live app</a>
+            <a href="https://fintrack-suganjan.netlify.app" class="btn" target="_blank" rel="noopener">Try the live demo</a>
             <a href="https://github.com/sugan006/fintrack" class="btn btn-outline" target="_blank" rel="noopener">Code</a>
+            <a href="https://fintrack-api-clcv.onrender.com/scalar/v1" class="btn btn-outline" target="_blank" rel="noopener">API docs</a>
           </div>
         </div>
-      </div>
+        <p class="demo-note">
+          <i class="bx bx-info-circle"></i> Tap <strong>Quick look</strong> on the login page for a read-only demo with sample
+          data, no sign-up. The free server may take up to a minute to wake up.
+        </p>
 
-      <h2 class="heading small-heading">Early <span>Projects</span></h2>
-
-      <div class="portfolio-container">
-        <div class="portfolio-box">
-          <img src="images/portfolio2.jpg" alt="Movie search app" />
-          <div class="portfolio-layer">
-            <h4>Movie Search</h4>
-            <p>React app using hooks to search a list of movies</p>
-            <a href="https://movie-site-search-react.netlify.app" target="_blank" rel="noopener" aria-label="Open Movie Search"
-              ><i class="bx bx-link-external"></i
-            ></a>
-          </div>
+        <div class="case-gallery">
+          <img src="images/fintrack-ask.jpg" alt="FinTrack Ask page answering questions about spending and balances" loading="lazy" width="1280" height="800" />
+          <img src="images/fintrack-mobile-ask.jpg" alt="FinTrack AI assistant on a phone" loading="lazy" width="540" height="1099" />
         </div>
 
-        <div class="portfolio-box">
-          <img src="images/tic.jpg" alt="Tic Tac Toe game" />
-          <div class="portfolio-layer">
-            <h4>Tic Tac Toe</h4>
-            <p>Browser game built with JavaScript</p>
-            <a href="https://sugan006.github.io/tic-tac-toe-basic/" target="_blank" rel="noopener" aria-label="Open Tic Tac Toe"
-              ><i class="bx bx-link-external"></i
-            ></a>
-          </div>
-        </div>
+        <h4 class="case-heading">How the AI assistant works</h4>
+        <ol class="steps">
+          <li>
+            <i class="bx bx-message-rounded-dots"></i>
+            <h5>You ask</h5>
+            <p>"Where did my money go last month?"</p>
+          </li>
+          <li>
+            <i class="bx bx-bot"></i>
+            <h5>AI reads the question</h5>
+            <p>Google Gemini turns it into a small JSON request. It only sees the question and account or category names, never amounts.</p>
+          </li>
+          <li>
+            <i class="bx bx-check-shield"></i>
+            <h5>Code calculates the answer</h5>
+            <p>The API validates the request and computes every number from the database, so the answer can't be made up.</p>
+          </li>
+        </ol>
 
-        <div class="portfolio-box">
-          <img src="images/portfolio3.jpg" alt="Calculator app" />
-          <div class="portfolio-layer">
-            <h4>Calculator</h4>
-            <p>Calculator built with React</p>
-            <a href="https://sugan006.github.io/calculator-app/" target="_blank" rel="noopener" aria-label="Open Calculator"
-              ><i class="bx bx-link-external"></i
-            ></a>
-          </div>
-        </div>
-      </div>
+        <h4 class="case-heading">Highlights and decisions</h4>
+        <ul class="highlights">
+          <li><i class="bx bx-lock-alt"></i> Approval-based access with expiring accounts, an admin page and Telegram alerts</li>
+          <li><i class="bx bx-show"></i> Read-only demo enforced on the server, not just hidden in the UI</li>
+          <li><i class="bx bx-tachometer"></i> Daily and per-minute AI limits to stay within the free API quota</li>
+          <li><i class="bx bx-mobile-alt"></i> Installable PWA with an offline page and mobile navigation</li>
+          <li><i class="bx bx-test-tube"></i> 83 xUnit tests and CI on every pull request</li>
+          <li><i class="bx bx-transfer-alt"></i> Started on AWS, then moved to Render and Neon to run at no cost</li>
+        </ul>
+
+        <ul class="tags">
+          <li>ASP.NET Core (.NET 10)</li>
+          <li>EF Core</li>
+          <li>PostgreSQL</li>
+          <li>Google Gemini</li>
+          <li>JWT &amp; roles</li>
+          <li>xUnit</li>
+          <li>Next.js</li>
+          <li>TypeScript</li>
+          <li>Tailwind</li>
+          <li>PWA</li>
+          <li>Docker</li>
+          <li>GitHub Actions</li>
+        </ul>
+      </article>
+
+      <p class="early-projects">
+        Early learning projects:
+        <a href="https://movie-site-search-react.netlify.app" target="_blank" rel="noopener">Movie Search (React)</a> ·
+        <a href="https://sugan006.github.io/tic-tac-toe-basic/" target="_blank" rel="noopener">Tic Tac Toe (JavaScript)</a> ·
+        <a href="https://sugan006.github.io/calculator-app/" target="_blank" rel="noopener">Calculator (React)</a>
+      </p>
     </section>
 
     <!-- contact (handled by Netlify Forms) -->
     <section class="contact" id="contact">
       <h2 class="heading">Contact <span>Me</span></h2>
+      <p class="contact-intro">
+        Hiring for a .NET or full-stack role, or need an AI feature built properly? Write to me at
+        <a href="mailto:senthilkumaran.suganjan@gmail.com">senthilkumaran.suganjan@gmail.com</a>, connect on
+        <a href="https://www.linkedin.com/in/suganjan-senthilkumaran-9163b31ab" target="_blank" rel="noopener">LinkedIn</a>,
+        or use the form.
+      </p>
 
       <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
         <input type="hidden" name="form-name" value="contact" />
         <p class="hidden-field"><label>Don't fill this out: <input name="bot-field" /></label></p>
         <div class="input-box">
-          <input type="text" name="name" placeholder="Full Name" required />
-          <input type="email" name="email" placeholder="Email Address" required />
+          <input type="text" name="name" placeholder="Full Name" aria-label="Full name" required />
+          <input type="email" name="email" placeholder="Email Address" aria-label="Email address" required />
         </div>
         <div class="input-box">
-          <input type="tel" name="phone" placeholder="Phone Number (optional)" />
-          <input type="text" name="subject" placeholder="Subject" required />
+          <input type="tel" name="phone" placeholder="Phone Number (optional)" aria-label="Phone number (optional)" />
+          <input type="text" name="subject" placeholder="Subject" aria-label="Subject" required />
         </div>
-        <textarea name="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
+        <textarea name="message" cols="30" rows="10" placeholder="Your Message" aria-label="Your message" required></textarea>
         <input type="submit" value="Send Message" class="btn" />
       </form>
     </section>
