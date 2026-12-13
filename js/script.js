@@ -48,7 +48,7 @@ ScrollReveal({
 
 ScrollReveal().reveal(".home-content, .heading", { origin: "top" });
 ScrollReveal().reveal(
-  ".home-img, .services-container, .timeline, .case-study, .contact form",
+  ".home-img, .services-container, .timeline, .case-study, .project-card, .contact form",
   { origin: "bottom" }
 );
 ScrollReveal().reveal(".home-content h1, .about-facts", { origin: "left" });
